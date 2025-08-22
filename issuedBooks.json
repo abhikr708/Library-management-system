@@ -1,0 +1,27 @@
+[
+    {
+        "isbn": "1234567890",
+        "bookName": "Book A",
+        "author": "Author A",
+        "issuedDate": "2025-05-01",
+        "dateOfReturn": "2025-05-15",
+        "returned": "No"
+    },
+    {
+        "isbn": "0987654321",
+        "bookName": "Book B",
+        "author": "Author B",
+        "issuedDate": "2025-05-02",
+        "dateOfReturn": "2025-05-16",
+        "returned": "Yes"
+    },
+    {
+        "isbn": "0987654321",
+        "bookName": "Book B",
+        "author": "Author B",
+        "issuedDate": "2025-05-02",
+        "dateOfReturn": "2025-05-16",
+        "returned": "Yes"
+    }
+
+]

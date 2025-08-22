@@ -1,0 +1,32 @@
+[
+    {
+        "title": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "category": "Fiction",
+        "isbn": "9780060935467"
+    },
+    {
+        "title": "1984",
+        "author": "George Orwell",
+        "category": "Dystopian",
+        "isbn": "9780451524935"
+    },
+    {
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "category": "Classic",
+        "isbn": "9780743273565"
+    },
+    {
+        "title": "The Catcher in the Rye",
+        "author": "J.D. Salinger",
+        "category": "Literature",
+        "isbn": "9780316769488"
+    },
+    {
+        "title": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "category": "Romance",
+        "isbn": "9780141439518"
+    }
+]

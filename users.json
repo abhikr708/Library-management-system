@@ -1,0 +1,42 @@
+[
+    {
+        "userId": 1,
+        "userName": "John Doe",
+        "booksIssued": "Book A",
+        "dateIssued": "2025-05-01",
+        "dateToReturn": "2025-05-15",
+        "returned": "No"
+    },
+    {
+        "userId": 2,
+        "userName": "Jane Smith",
+        "booksIssued": "Book B",
+        "dateIssued": "2025-05-02",
+        "dateToReturn": "2025-05-16",
+        "returned": "Yes"
+    },
+    {
+        "userId": 3,
+        "userName": "Alice Johnson",
+        "booksIssued": "Book C",
+        "dateIssued": "2025-05-03",
+        "dateToReturn": "2025-05-17",
+        "returned": "No"
+    },
+    {
+        "userId": 4,
+        "userName": "Bob Brown",
+        "booksIssued": "Book D",
+        "dateIssued": "2025-05-04",
+        "dateToReturn": "2025-05-18",
+        "returned": "Yes"
+    },
+    {
+        "userId": 5,
+        "userName": "Charlie Davis",
+        "booksIssued": "Book E",
+        "dateIssued": "2025-05-05",
+        "dateToReturn": "2025-05-19",
+        "returned": "No"
+    }
+]

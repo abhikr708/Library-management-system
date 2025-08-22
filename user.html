@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User</title>
+    <link rel="stylesheet" href="user.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-book-open"></i>
+                    LibrarySystem
+                </div>
+                <div class="nav-links">
+                    <a href="#" id="dashboard-tab">Dashboard</a>
+                    <a href="#" id="get-category-tab">Category</a>
+                    <a href="#" id="get-authors-tab">Get authors</a>
+                    <a href="#" id="list-books-tab">List Books</a>
+                    <a href="#" id="issued-books-tab">Issued Books</a>
+                    <a href="#" id="profile-tab">Profile</a>
+                    <a href="./homepage.html" id="logout-btn"> Log Out</a>
+                </div>
+            </nav>
+        </header>
+
+        <!-- main content -->
+        <main>
+            <section class="features dashboard active" id="dashboard-section">
+                <h2>User Dashboard</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Number of books issued</h3>
+                        <p>5</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-arrow-rotate-left"></i>
+                        </div>
+                        <h3>Books returned</h3>
+                        <p>3</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-xmark"></i>
+                        </div>
+                        <h3>Books not returned</h3>
+                        <p>3</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- List all the avalable books in library -->
+
+            <!-- Get Authors Section -->
+            <section class="features get-authors" id="get-authors-section">
+                <h2>Authors List</h2>
+                <ul id="authors-list">
+                    <!-- Authors will be listed here -->
+                    <li>J.K. Rowling</li>
+                    <li>J.K. Rowling</li>
+                </ul>
+            </section>
+
+
+            <!-- Get Category Section -->
+            <section class="features get-category" id="get-category-section">
+                <h2>Categories List</h2>
+                <ul id="categories-list">
+                    <!-- Categories will be listed here -->
+                    <li>Fantacy</li>
+                    <li>Crime</li>
+                </ul>
+                <!-- <div id="category-books">
+                    <li>Harry potter</li>
+                    <li>Lucifer</li>
+                     Books related to the selected category will appear here
+                </div> -->
+            </section>
+
+
+            <!-- list available books in libarary -->
+            <section class="features list-books" id="list-books-section">
+                <h2>Library Books Catalog</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Author</th>
+                            <th>Category</th>
+                            <th>ISBN</th>
+                        </tr>
+                    </thead>
+                    <tbody id="books-table-body">
+                        <!-- Book data will be inserted here -->
+                    </tbody>
+                </table>
+            </section>
+
+
+
+            <!-- Issued Books catalog section -->
+            <section class="features issued-books" id="issued-books-section">
+                <h2>Issued Books Catalog</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ISBN</th>
+                            <th>Book Name</th>
+                            <th>Author</th>
+                            <th>Issued Date</th>
+                            <th>Date of Return</th>
+                            <th>Returned</th>
+                        </tr>
+                    </thead>
+                    <tbody id="issued-books-body">
+                        <!-- Issued book data will be inserted here -->
+                    </tbody>
+                </table>
+            </section>
+
+
+
+
+            <!-- Profile section -->
+            <section class="features profile" id="profile-section">
+                <h2>User Profile</h2>
+                <div class="profile-info">
+                    <p><strong>Username:</strong> <span id="username">AbhishekKumar</span></p>
+                    <p><strong>Email:</strong> <span id="email">abhikr@cognizant.com</span></p>
+                    <p><strong>User ID:</strong> <span id="user-id">12345</span></p>
+                </div>
+                <button id="change-password-btn">Change Password</button>
+                <div class="change-password">
+                    <h3>Change Password</h3>
+                    <form id="change-password-form">
+                        <label for="current-password">Current Password:</label>
+                        <input type="password" id="current-password" name="current-password" required>
+                        <label for="new-password">New Password:</label>
+                        <input type="password" id="new-password" name="new-password" required>
+                        <label for="confirm-password">Confirm New Password:</label>
+                        <input type="password" id="confirm-password" name="confirm-password" required>
+                        <button type="submit">Change Password</button>
+                    </form>
+                </div>
+            </section>
+
+        </main>
+
+
+
+        <footer>
+            <p> Library Management System.</p>
+            <p>A comprehensive solution for modern library management</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- script -->
+    <script src="user.js"></script>
+</body>
+
+</html>

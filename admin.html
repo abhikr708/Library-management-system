@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-book-open"></i>
+                    LibrarySystem
+                </div>
+                <div class="nav-links">
+                    <a href="#" id="dashboard-tab">Dashboard</a>
+                    <a href="#" id="add-book-tab">Add Book</a>
+                    <a href="#" id="get-authors-tab">Get authors</a>
+                    <a href="#" id="issue-book-tab">Issue Books</a>
+                    <a href="#" id="return-book-tab">Return Books</a>
+                    <a href="#" id="registered-user-tab">Registered Users</a>
+                    <a href="#" class="logout-btn" id="logout-btn"> Log Out</a>
+                </div>
+            </nav>
+        </header>
+
+        <!-- main content -->
+        <main>
+            <section class="features dashboard active" id="dashboard-section">
+                <h2>Admin Dashboard</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h3>Books Listed</h3>
+                        <p>4</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Number of books issued</h3>
+                        <p>5</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-arrow-rotate-left"></i>
+                        </div>
+                        <h3>Books returned</h3>
+                        <p>3</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3>Registered Users</h3>
+                        <p>10</p>
+                    </div>
+
+                    <!-- <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-at"></i>
+                        </div>
+                        <h3>Authors</h3>
+                        <p>Keep track of your current and past borrowings with detailed history records.</p>
+                    </div> -->
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h3>Category</h3>
+                        <p>13</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Add book section -->
+            <section class="features add-book" id="add-book-section">
+                <h2>Add a New Book</h2>
+                <form action="#" id="add-book-form">
+                    <div class="form-group">
+                        <label for="book-name">Book Name:</label>
+                        <input type="text" id="book-name" name="book-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="isbn">ISBN Number:</label>
+                        <input type="text" id="isbn" name="isbn" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="category">Category:</label>
+                        <input type="text" id="category" name="category" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="author">Author:</label>
+                        <input type="text" id="author" name="author" required>
+                    </div>
+                    <button type="submit">Add Book</button>
+                </form>
+            </section>
+
+
+            <!-- Get Authors Section -->
+            <section class="features get-authors" id="get-authors-section">
+                 <h2>Authors List</h2>
+                 <ul id="authors-list">
+                     <!-- Authors will be listed here -->
+                      <li>J.K. Rowling</li>
+                      <li>J.K. Rowling</li>
+                 </ul>
+            </section>
+
+
+            <!-- Issue Books Section  -->
+            <section class="features issue-book" id="issue-book-section">
+                <h2>Issue Book</h2>
+                <form action="#" id="issue-book-form">
+                    <div class="form-group">
+                        <label for="student-id">Student ID / User ID:</label>
+                        <input type="text" id="student-id" name="student-id" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="isbn">ISBN Number or Book name:</label>
+                        <input type="text" id="isbn" name="isbn" required>
+                    </div>
+                    <button type="submit">Issue Book</button>
+                </form>
+            </section>
+
+            <!-- Return books section -->
+            <section class="features return-book issue-book" id="return-book-section">
+                <h2>Return Book</h2>
+                <form action="#" id="return-book-form">
+                    <div class="form-group">
+                        <label for="user-id">User ID:</label>
+                        <input type="text" id="user-id" name="user-id" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="book-id">Book ID:</label>
+                        <input type="text" id="book-id" name="book-id" required>
+                    </div>
+                    <button type="submit">Return Book</button>
+                </form>
+            </section>
+
+
+            <!-- Registered Users Section -->
+            <section class="features registered-users" id="registered-user-section">
+                <h2>Registered Users</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>User ID</th>
+                            <th>User Name</th>
+                            <th>Books Issued (ISBN)</th>
+                            <th>Date Issued</th>
+                            <th>Date to Return</th>
+                            <th>Returned</th>
+                        </tr>
+                    </thead>
+                    <tbody id="user-table-body">
+                        <!-- registered users will appear here -->
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+        <footer>
+            <p>Library Management System.</p>
+            <p>A comprehensive solution for modern library management</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </footer>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>

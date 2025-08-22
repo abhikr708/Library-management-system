@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="homepage.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <div class="logo">
+                    <i class="fas fa-book-open"></i>
+                    LibrarySystem
+                </div>
+                <div class="nav-links">
+                    <a href="./homepage.html"><i class="fas fa-home"></i> Home</a>
+                    <a href="#"><i class="fas fa-book"></i> Catalog</a>
+                    <a href="#"><i class="fas fa-info-circle"></i> About</a>
+                    <a href="#"><i class="fas fa-phone"></i> Contact</a>
+                </div>
+            </nav>
+        </header>
+        
+        <main>
+            <div class="hero">
+                <h1>Welcome to Library Management System</h1>
+                <p>Discover a seamless way to manage and access library resources. Our system offers an efficient platform for both administrators and users to handle books, memberships, and more.</p>
+                <p>Sign up now to search through our extensive collection, reserve books, and manage your borrowing history.</p>
+            </div>
+            
+            <div class="auth-container">
+                <div class="tab-container">
+                    <div class="tab active" id="tab-login">User Login</div>
+                    <div class="tab" id="tab-signup">User Signup</div>
+                    <div class="tab" id="tab-admin">Admin Login</div>
+                </div>
+                
+                <!-- User Login Form -->
+                <div class="form-container active" id="form-login">
+                    <form id="login-form" action="./user.html" action="get">
+                        <div class="form-group">
+                            <label for="login-email">Email</label>
+                            <input type="email" id="login-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" required>
+                        </div>
+                        <button type="submit">Login</button>
+                        <div class="form-footer">
+                            <p>Don't have an account? <a href="#" id="switch-to-signup">Sign up</a></p>
+                            <p><a href="#">Forgot password?</a></p>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- User Signup Form -->
+                <div class="form-container" id="form-signup">
+                    <form id="signup-form" action="./user.html" action="get">
+                        <div class="form-group">
+                            <label for="signup-name">Full Name</label>
+                            <input type="text" id="signup-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-email">Email</label>
+                            <input type="email" id="signup-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-password">Password</label>
+                            <input type="password" id="signup-password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-confirm">Confirm Password</label>
+                            <input type="password" id="signup-confirm" required>
+                        </div>
+                        <button type="submit">Create Account</button>
+                        <div class="form-footer">
+                            <p>Already have an account? <a href="#" id="switch-to-login">Login</a></p>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Admin Login Form -->
+                <div class="form-container" id="form-admin">
+                    <form id="admin-form" action="./admin.html" method="get">
+                        <div class="form-group">
+                            <label for="admin-username">Admin Username</label>
+                            <input type="text" id="admin-username" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="admin-password">Password</label>
+                            <input type="password" id="admin-password" required>
+                        </div>
+                        <button type="submit">Admin Login</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+        
+        <section class="features">
+            <h2>Discover Our Features</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Advanced Search</h3>
+                    <p>Easily find books by title, author, genre, or ISBN with our powerful search functionality.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Reservation System</h3>
+                    <p>Reserve books in advance and get notified when they become available.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-history"></i>
+                    </div>
+                    <h3>Borrowing History</h3>
+                    <p>Keep track of your current and past borrowings with detailed history records.</p>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <p>Library Management System.</p>
+            <p>A comprehensive solution for modern library management</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- script -->
+    <script src="homepage.js"></script>
+
+</body>
+</html>
